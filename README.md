@@ -73,18 +73,12 @@ On top of that, after having tried software like
 powerful way to design mechanical 3D systems and this project is an exploration
 of that, but for optical systems.
 
-> [!WARNING]
-> This project is in its very early stages, the API **will** change without
-> warning. A stable release is still very far in the future.
-
 ## Funding
 
-This project is funded through [NGI0 Commons Fund](https://nlnet.nl/commonsfund), a fund established by [NLnet](https://nlnet.nl) with financial support from the European Commission's [Next Generation Internet](https://ngi.eu) program. Learn more at the [NLnet project page](https://nlnet.nl/project/Torch-LensMaker).
+This project was funded through [NGI0 Commons Fund](https://nlnet.nl/commonsfund), a fund established by [NLnet](https://nlnet.nl) with financial support from the European Commission's [Next Generation Internet](https://ngi.eu) program. Learn more at the [NLnet project page](https://nlnet.nl/project/Torch-LensMaker).
 
 [<img src="https://nlnet.nl/logo/banner.png" alt="NLnet foundation logo" width="20%" />](https://nlnet.nl)
 [<img src="https://nlnet.nl/image/logos/NGI0_tag.svg" alt="NGI Zero Logo" width="20%" />](https://nlnet.nl/commonsfund)
-
-Also please consider [sponsoring me on GitHub](https://github.com/sponsors/victorpoughon) or [Buying me a Coffee](https://buymeacoffee.com/victorpoughon) to support the future of open-source optical modeling. Thank you! 💚
 
 ## Features
 
@@ -118,61 +112,6 @@ Design principles and features (SOME OF THESE ARE WORK IN PROGRESS):
 * **Web viewer**: [tlmviewer](https://github.com/victorpoughon/tlmviewer) is a
   3D viewer component for Torch Lens Maker. It is a TypeScript project based on
   ThreeJS and is developed side-by-side with the python package.
-
-For more discussion of these features, see [the documentation](https://victorpoughon.github.io/torchlensmaker/features).
-
-## Installation
-
-```sh
-pip install torchlensmaker
-```
-
-For more installation info, including how to setup tlmviewer, [see the documentation](https://victorpoughon.github.io/torchlensmaker/installation).
-
-## About
-
-The origin of this project is double:
-
-### I wanted to learn Optics
-
-I have been teaching myself optics, and I've been sometimes frustrated by
-approximations and general lack of rigor in the way the field is being taught.
-As someone with a strong software background, but a total noob in optics,
-approximations like sin(x) = x seem to make sense if you're Isaac Newton
-designing a telescope with pen and paper in the 17th century, but today I think
-non linear optimization has gotten so remarkably powerful that we should start
-there. Teaching optics with ideal equations like 1/u + 1/v = 1/f or the lens
-maker equation that are never true in real life is in my opinion misleading. At
-least to me it was super confusing until I let go of it and embraced the non
-linearity of Snell's law! In my opinion, those equations should be presented as
-the over-simplified approximate but historically useful model that they are, not
-as Chapter 1 of how lenses work. It's not! Spherical aberration is not part of
-physics, it's part of engineering. It's a consequence of solving a non linear
-system too approximately!
-
-Also, I strongly believe that you only truly understand something once
-you've programmed a computer to do it. I am fascinated by optics, and _Torch
-Lens Maker_ is a learning project for me. Every time I add a new feature it
-deepens my understanding of the physics of it. For example, what is an image? I
-know what an image is for a computer, it's a 2D grid of pixel data... right?
-Yeah sure, but in optics it's totally different! I have not yet found an optics
-textbook that satisfyingly defines what an image is. The best I got was in a Khan
-Academy video where it was said "an image is where rays of light converge".
-Still, I think it's more subtle than that (sometimes they don't converge, and
-still an image is formed)!
-
-### Recurse Center
-
-In Winter 2024, I attended the [Recurse Center](https://www.recurse.com/), a
-technical retreat for programmers. At the Recurse Center, you become a better
-programmer by working at the edge of your abilities, learning generously and
-working on your own projects. _Torch Lens Maker_ was my main project during my
-batch, and I was able to work on it full time for 12 weeks, making great
-progress and having great fun! Now that my batch has ended, I'm looking for a
-way to keep working on it because I believe it has great potential. I don't want
-all lenses in the future to be designed with 5 figures closed-source commercial
-software, we can do better! Look at how machine learning enjoys state of the art
-open-source tooling. Let's do the same for optics!
 
 <hr/>
 
