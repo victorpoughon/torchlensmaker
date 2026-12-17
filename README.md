@@ -1,10 +1,7 @@
-[<img src="./docs/readme_images/logo-title.png">](https://github.com/victorpoughon/torchlensmaker)
+> [!WARNING]
+> **Torch Lens Maker development has been discontinued and this repository is now archived.**
 
-![GitHub Repo stars](https://img.shields.io/github/stars/victorpoughon/torchlensmaker?style=flat&label=stars&labelColor=%233a69c5&color=black)
-![Python Version from PEP 621 TOML](https://img.shields.io/python/required-version-toml?tomlFilePath=https%3A%2F%2Fraw.githubusercontent.com%2Fvictorpoughon%2Ftorchlensmaker%2Frefs%2Fheads%2Fmain%2Fpyproject.toml&logo=python&logoColor=yellow&color=yellowgreen)
-![GitHub License](https://img.shields.io/github/license/victorpoughon/torchlensmaker?color=gold)
-![PyPI - Version](https://img.shields.io/pypi/v/torchlensmaker)
-![Static Badge](https://img.shields.io/badge/PyTorch-powered-red?logo=PyTorch)
+# Torch Lens Maker
 
 Welcome to **Torch Lens Maker**, an open-source Python library for
 differentiable geometric optics based on [PyTorch](https://pytorch.org/).
